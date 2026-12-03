@@ -1,7 +1,6 @@
 # 🔬 AUTOMATA LAB — Formal Language & Automata Simulator
 
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-brightgreen)](https://anushka-n2204.github.io/FLA/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 An interactive, single-file web simulator for **Formal Languages and Automata Theory (FLA)** featuring a Pumping Lemma non-context-freeness proof visualizer, a step-by-step Pushdown Automaton (PDA) simulator, and an interactive theory reference.
 
@@ -42,9 +41,3 @@ git clone https://github.com/anushka-n2204/FLA.git
 cd FLA
 open index.html   # or open directly in any modern browser
 ```
-
----
-
-## 📄 License
-
-This project is licensed under the [MIT License](LICENSE).
